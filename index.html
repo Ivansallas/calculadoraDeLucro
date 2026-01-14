@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucro do Motorista</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2><i class="fas fa-car"></i> Lucro do Motorista</h2>
+
+        <div class="input-group">
+            <i class="fas fa-road"></i>
+            <input type="number" id="km" placeholder="Km rodados">
+        </div>
+        
+        <div class="input-group">
+            <i class="fas fa-money-bill-wave"></i>
+            <input type="number" id="receita" placeholder="Total recebido (R$)">
+        </div>
+        
+        <div class="input-group">
+            <i class="fas fa-route"></i>
+            <input type="number" id="corridas" placeholder="Número de corridas">
+        </div>
+
+        <div class="input-group">
+            <i class="fas fa-gas-pump"></i>
+            <input type="number" id="consumo" placeholder="Consumo (km/l)">
+        </div>
+        
+        <div class="input-group">
+            <i class="fas fa-dollar-sign"></i>
+            <input type="number" id="combustivel" placeholder="Preço do combustível">
+        </div>
+        
+        <div class="input-group">
+            <i class="fas fa-percent"></i>
+            <input type="number" id="taxa" placeholder="Taxa do app (%)">
+        </div>
+
+        <button onclick="calcular()"><i class="fas fa-calculator"></i> Calcular</button>
+
+        <div id="resultado" class="result"></div>
+    </div>
+
+<div id="referencias" class="modal">
+    <div class="modal-content">
+
+        <span class="close" onclick="fecharAjuda()">&times;</span>
+
+        <h3><i class="fas fa-chart-line"></i> Qual é o melhor custo por km?</h3>
+
+        <p>
+            Todo motorista possui um custo real por quilômetro rodado.
+            Considerando combustível, consumo do veículo e uso urbano,
+            esse custo médio gira em torno de:
+        </p>
+
+        <p><strong>R$ 0,69 por km</strong></p>
+
+        <p>Esse valor existe mesmo antes de considerar:</p>
+
+        <ul>
+            <li>Taxa do aplicativo</li>
+            <li>Desgaste do veículo</li>
+            <li>Manutenção</li>
+            <li>Tempo parado</li>
+        </ul>
+
+        <p>
+            Por isso, não basta a corrida pagar apenas o combustível.
+            Para ter lucro real, é necessário ganhar pelo menos:
+        </p>
+
+        <p><strong>R$ 2,00 por km rodado</strong></p>
+
+        <h3><i class="fas fa-thermometer-half"></i> Termômetro da corrida</h3>
+
+        <div class="termometro ruim">
+            🔴 Abaixo de R$ 1,50/km – Corrida ruim (prejuízo)
+        </div>
+
+        <div class="termometro medio">
+            🟡 Entre R$ 1,50 e R$ 1,99/km – Corrida aceitável
+        </div>
+
+        <div class="termometro bom">
+            🟢 A partir de R$ 2,00/km – Corrida boa (lucro real)
+        </div>
+
+        <p class="dica">
+            <strong>Dica rápida:</strong><br>
+            Multiplique os km da corrida por 2.<br>
+            Se o valor pago for igual ou maior, vale a pena aceitar.
+        </p>
+
+    </div>
+</div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
